@@ -1,0 +1,90 @@
+.card {
+  position: relative;
+  margin-top: 39px;
+  transition: transform 0.3s ease-in-out;
+
+  img {
+    position: absolute;
+    left: 30px;
+    top: -39px;
+    background-color: var(--orange\90);
+    padding: 20px;
+    border: 2px solid var(--grey\15);
+    border-radius: 12px;
+  }
+
+  /*card hover */
+  &:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+  }
+}
+
+.content {
+  background-color: white;
+  padding: 80px 50px 50px;
+  border: 2px solid var(--grey\15);
+  box-shadow: 6px 6px 0px 2px var(--grey\10);
+  border-radius: 12px;
+  height: 100%;
+
+  h3 {
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 130%;
+    margin-bottom: 20px;
+    color: var(--grey\10);
+  }
+  p {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    color: var(--grey\30);
+  }
+}
+
+@media (max-width: 1600px) {
+  .card {
+    margin-top: 35px;
+
+    img {
+      width: 56px;
+      left: 24px;
+      top: -35px;
+      padding: 16px;
+      border-radius: 8px;
+    }
+  }
+
+  .content {
+    padding: 60px 38px 40px;
+    box-shadow: 4px 4px 0px 2px var(--grey\10);
+    border-radius: 10px;
+
+    h3 {
+      font-size: 24px;
+      line-height: 130%;
+      margin-bottom: 16px;
+    }
+    p {
+      font-size: 16px;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .card {
+    margin-top: 35px;
+  }
+
+  .content {
+    padding: 50px 38px 30px 30px;
+    box-shadow: 4px 4px 0px 1px var(--grey\10);
+    border-radius: 10px;
+
+    h3 {
+      font-size: 22px;
+    }
+  }
+}

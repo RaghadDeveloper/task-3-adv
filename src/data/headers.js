@@ -1,0 +1,27 @@
+export const benefitsHeader = {
+  subTitle: "Children Deserve Bright Future",
+  title: "Our Benefits",
+  description:
+    "With a dedicated team of experienced educators, state-of-the-art facilities, and a comprehensive curriculum, we aim to lay a strong foundation for your child's future.",
+};
+
+export const testimonialsHeader = {
+  subTitle: "Their Happy Words 🤗",
+  title: "Our Testimonials",
+  description:
+    "Our testimonials are heartfelt reflections of the nurturing environment we provide, where children flourish both academically and emotionally.",
+};
+
+export const faqHeader = {
+  subTitle: "Solutions For The Doubts",
+  title: "Frequently Asked Questions",
+  description:
+    "Find all the essential information you need in our FAQ section, designed to address the most frequently asked questions and help you make informed decisions for your child's education.",
+};
+
+export const ExploreHeader = {
+  subTitle: "Explore More",
+  title: "Navigate through our Pages",
+  description:
+    "Your gateway to discovering a wealth of valuable information about our kindergarten school, Feel free to explore and learn more about the enriching experiences that await your child at our kindergarten school",
+};

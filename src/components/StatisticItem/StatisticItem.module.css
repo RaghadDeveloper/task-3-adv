@@ -1,0 +1,37 @@
+.statisticItem {
+  width: max-content;
+
+  span {
+    font-weight: 800;
+    font-size: 44px;
+    line-height: 150%;
+  }
+
+  p {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+  }
+}
+
+@media (max-width: 1700px) {
+  .statisticItem span {
+    font-size: 34px;
+  }
+  .statisticItem p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 992px) {
+  .statisticItem {
+    text-align: center;
+    width: 100%;
+    padding-bottom: 20px;
+    border-bottom: 2px solid var(--grey\15);
+  }
+  .statisticItem:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+}

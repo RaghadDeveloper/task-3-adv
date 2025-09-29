@@ -1,0 +1,14 @@
+import styles from "./Header.module.css";
+import NavBar from "../NavBar/NavBar";
+import TopBar from "../TopBar/TopBar";
+
+const Header = () => {
+  return (
+    <header className={styles.header}>
+      <TopBar />
+      <NavBar />
+    </header>
+  );
+};
+
+export default Header;

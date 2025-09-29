@@ -1,0 +1,144 @@
+.topBar {
+  position: relative;
+  margin: 0px 50px 14px 51px;
+  padding: 12px;
+  text-align: center;
+  background-color: var(--orange\90);
+  border: 2px solid var(--grey\15);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.topBar div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  font-weight: 500;
+  line-height: 150%;
+  font-size: 1.25rem;
+  color: var(--grey\15);
+  z-index: 100;
+}
+
+.topbarLeftMdImg,
+.topbarRightMdImg,
+.topbarCircleLeftMdImg,
+.topbarCircleRightMdImg,
+.topbarLeftSmImg,
+.topbarRightSmImg,
+.topbarCircleLeftSmImg,
+.topbarCircleRightSmImg {
+  display: none;
+}
+
+.topbarLeftLgImg,
+.topbarLeftMdImg,
+.topbarLeftSmImg,
+.topbarCircleLeftSmImg {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.topbarRightLgImg,
+.topbarRightMdImg,
+.topbarRightSmImg {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.topbarCircleLeftLgImg,
+.topbarCircleLeftMdImg {
+  position: absolute;
+  top: 0;
+}
+
+.topbarCircleRightLgImg,
+.topbarCircleRightMdImg,
+.topbarCircleRightSmImg {
+  position: absolute;
+  bottom: 0;
+}
+
+/* images in large screen */
+.topbarCircleLeftLgImg {
+  left: 521.33px;
+}
+
+.topbarCircleRightLgImg {
+  right: 564.72px;
+}
+
+/* images in medium screen */
+
+.topbarCircleLeftMdImg {
+  left: 292.32px;
+}
+
+.topbarCircleRightMdImg {
+  right: 148.22px;
+}
+
+/* images in small screen */
+.topbarCircleRightSmImg {
+  right: 0;
+}
+
+@media (max-width: 1600px) {
+  .topbarLeftLgImg,
+  .topbarRightLgImg,
+  .topbarCircleLeftLgImg,
+  .topbarCircleRightLgImg {
+    display: none;
+  }
+
+  .topbarLeftMdImg,
+  .topbarRightMdImg,
+  .topbarCircleLeftMdImg,
+  .topbarCircleRightMdImg {
+    display: block;
+  }
+
+  .topBar {
+    padding: 10px;
+  }
+
+  .topBar div {
+    font-size: 1rem;
+  }
+
+  .arrowRight {
+    width: 24px;
+  }
+}
+
+@media (max-width: 992px) {
+  .topbarLeftMdImg,
+  .topbarRightMdImg,
+  .topbarCircleLeftMdImg,
+  .topbarCircleRightMdImg {
+    display: none;
+  }
+
+  .topbarLeftSmImg,
+  .topbarRightSmImg,
+  .topbarCircleLeftSmImg,
+  .topbarCircleRightSmImg {
+    display: block;
+  }
+
+  .topBar {
+    margin: 0 16px 14px 17px;
+  }
+
+  .topBar div {
+    font-size: 0.875rem;
+    gap: 10px;
+  }
+
+  .arrowRight {
+    width: 20px;
+  }
+}

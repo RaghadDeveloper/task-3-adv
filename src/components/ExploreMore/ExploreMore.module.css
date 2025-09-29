@@ -1,0 +1,27 @@
+.exploreMore {
+  margin: 0 162px 200px;
+}
+
+.pageCards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+}
+
+@media (max-width: 1600px) {
+  .exploreMore {
+    margin: 0 80px 150px;
+  }
+  .pageCards {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 992px) {
+  .exploreMore {
+    margin: 0 16px 80px;
+  }
+  .pageCards {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
