@@ -1,6 +1,6 @@
-import styles from "./BenefitCard.module.css";
+import styles from "./CommonCard.module.css";
 
-const BenefitCard = ({ card }) => {
+const CommonCard = ({ card }) => {
   const { icon, title, description } = card;
 
   return (
@@ -14,4 +14,4 @@ const BenefitCard = ({ card }) => {
   );
 };
 
-export default BenefitCard;
+export default CommonCard;
