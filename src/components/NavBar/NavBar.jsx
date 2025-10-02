@@ -2,17 +2,11 @@ import { HiOutlineMenuAlt3 } from "react-icons/hi";
 import styles from "./NavBar.module.css";
 import { useState } from "react";
 import { IoMdClose } from "react-icons/io";
+import { NavLink } from "react-router-dom";
+import { navLinks } from "../../data/navbar";
 
 const NavBar = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const links = [
-    "Home",
-    "About Us",
-    "Academics",
-    "Admissions",
-    "Student Life",
-    "Contact",
-  ];
 
   return (
     <nav className={styles.navBar}>
@@ -23,9 +17,16 @@ const NavBar = () => {
 
       <div className={isOpen ? styles.mobileMenu : styles.menu}>
         <ul>
-          {links.map((link) => (
-            <li className={link === "Home" ? styles.active : ""} key={link}>
-              <a href="#">{link}</a>
+          {navLinks?.map((link) => (
+            <li key={link.path}>
+              <NavLink
+                to={link.path}
+                className={({ isActive }) =>
+                  isActive ? styles.active : undefined
+                }
+              >
+                {link.name}
+              </NavLink>
             </li>
           ))}
         </ul>

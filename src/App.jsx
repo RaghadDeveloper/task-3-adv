@@ -7,6 +7,7 @@ import Header from "./components/Header/Header";
 import Hero from "./components/Hero/Hero";
 import Testimonials from "./components/Testimonials/Testimonials";
 import Loader from "./components/Loader/Loader";
+import { Outlet } from "react-router-dom";
 
 function App() {
   const [loading, setLoading] = useState(false);
@@ -29,11 +30,7 @@ function App() {
   return (
     <div className="app">
       <Header />
-      <Hero />
-      <Benefits />
-      <Testimonials />
-      <Faq />
-      <ExploreMore />
+      <Outlet />
       <Footer />
     </div>
   );
