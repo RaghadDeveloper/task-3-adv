@@ -25,3 +25,10 @@ export const ExploreHeader = {
   description:
     "Your gateway to discovering a wealth of valuable information about our kindergarten school, Feel free to explore and learn more about the enriching experiences that await your child at our kindergarten school",
 };
+
+export const missionVisionsHeader = {
+  subTitle: "Mission & Visions",
+  title: "Our Mission & Visions",
+  description:
+    "We are here to provide a nurturing and inclusive environment where young minds can thrive, fostering a love for learning and personal growth.",
+};

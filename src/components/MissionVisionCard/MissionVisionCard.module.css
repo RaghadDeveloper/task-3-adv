@@ -1,0 +1,72 @@
+.missionVisionCard {
+  border-radius: 12px;
+  padding: 60px;
+  background: #ffffff;
+  border: 2px solid var(--grey\15);
+  box-shadow: 6px 6px 0px 2px var(--grey\10);
+  flex: 1;
+
+  > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+  }
+}
+
+.title {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 130%;
+  color: var(--grey\10);
+}
+
+.description {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 150%;
+  color: var(--grey\20);
+}
+
+@media (max-width: 1600px) {
+  .missionVisionCard {
+    border-radius: 10px;
+    padding: 50px;
+    box-shadow: 4px 4px 0px 2px var(--grey\10);
+
+    > div {
+      margin-bottom: 50px;
+
+      img {
+        height: 60px;
+      }
+    }
+  }
+
+  .title {
+    font-size: 38px;
+  }
+
+  .description {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 1600px) {
+  .missionVisionCard {
+    padding: 38px;
+
+    > div {
+      margin-bottom: 40px;
+
+      img {
+        height: 50px;
+      }
+    }
+  }
+
+  .title {
+    font-size: 30px;
+  }
+}

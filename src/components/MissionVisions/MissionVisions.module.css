@@ -1,0 +1,28 @@
+.missionVisions {
+  margin: 0 162px 200px;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+@media (max-width: 1600px) {
+  .missionVisions {
+    margin: 0 80px 154px;
+  }
+  .cards {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 992px) {
+  .missionVisions {
+    margin: 0 16px 80px;
+  }
+  .cards {
+    gap: 30px;
+    flex-direction: column;
+  }
+}
