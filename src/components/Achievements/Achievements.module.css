@@ -1,0 +1,29 @@
+.achievements {
+  margin: 0 162px 200px;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+@media (max-width: 1600px) {
+  .achievements {
+    margin: 0 80px 154px;
+  }
+  .cards {
+    gap: 30px;
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 992px) {
+  .achievements {
+    margin: 0 16px 80px;
+  }
+  .cards {
+    margin-bottom: 30px;
+  }
+}
