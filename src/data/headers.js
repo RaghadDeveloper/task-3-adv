@@ -39,3 +39,10 @@ export const achievementsHeader = {
   description:
     "Little Learners Academy takes pride in our commitment to delivering high-quality education and outstanding student experiences. We are honored to have received various awards and recognitions for our dedication to early childhood education. These accolades reflect our team's relentless efforts in creating an exceptional learning environment for our students.",
 };
+
+export const teamMembersHeader = {
+  subTitle: "Our Teachers With Experties",
+  title: "Our Team Members",
+  description:
+    "At Little Learners Academy, our teaching team is the heart of our educational journey. We take great pride in employing highly qualified and passionate educators who possess a deep understanding of early childhood development. Our teachers create a warm and engaging atmosphere, encouraging curiosity, instilling confidence, and fostering a love for learning.",
+};

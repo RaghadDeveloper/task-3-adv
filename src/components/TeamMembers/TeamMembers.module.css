@@ -1,0 +1,27 @@
+.teamMembers {
+  margin: 0 162px 200px;
+}
+
+.membersCards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+}
+
+@media (max-width: 1600px) {
+  .teamMembers {
+    margin: 0 80px 150px;
+  }
+  .membersCards {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 992px) {
+  .teamMembers {
+    margin: 0 16px 80px;
+  }
+  .membersCards {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
