@@ -1,10 +1,10 @@
 import styles from "./Testimonials.module.css";
 import TestimonialCard from "../TestimonialCard/TestimonialCard";
-import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
 import { testimonialsCards } from "../../data/testimonialsCards";
 import { useEffect, useState } from "react";
 import SectionHeader from "../SectionHeader/SectionHeader";
 import { testimonialsHeader } from "../../data/headers";
+import SliderButton from "../SliderButton/SliderButton";
 
 const Testimonials = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -68,9 +68,8 @@ const Testimonials = () => {
     <section className={styles.testimonials}>
       <SectionHeader headerInfo={testimonialsHeader} />
       <div className={styles.carousel}>
-        <span className={styles.icon} onClick={handlePrev}>
-          <FaArrowLeft />
-        </span>
+        <SliderButton direction="prev" onClick={handlePrev} />
+
         <div className={styles.testimonialCards}>
           {testimonialsCards
             .slice(currentIndex, currentIndex + cardsToShow)
@@ -78,17 +77,12 @@ const Testimonials = () => {
               <TestimonialCard key={index} card={card} />
             ))}
         </div>
-        <span className={styles.icon} onClick={handleNext}>
-          <FaArrowRight />
-        </span>
+
+        <SliderButton direction="next" onClick={handleNext} />
       </div>
       <div className={styles.mobileControls}>
-        <span className={styles.icon} onClick={handlePrev}>
-          <FaArrowLeft />
-        </span>
-        <span className={styles.icon} onClick={handleNext}>
-          <FaArrowRight />
-        </span>
+        <SliderButton direction="prev" onClick={handlePrev} mobile />
+        <SliderButton direction="next" onClick={handleNext} mobile />
       </div>
     </section>
   );

@@ -13,15 +13,6 @@
   gap: 50px;
 }
 
-.icon {
-  border-radius: 8px;
-  border-width: 2px;
-  padding: 14px;
-  background-color: white;
-  border: 2px solid var(--grey\20);
-  height: fit-content;
-}
-
 .mobileControls {
   display: none;
   justify-content: center;
@@ -39,22 +30,12 @@
   .testimonialCards {
     gap: 40px;
   }
-  .icon {
-    padding: 12px;
-  }
 }
 @media (max-width: 992px) {
   .testimonials {
     margin: 0 16px 80px;
   }
-  .icon {
-    padding: 12px;
-    display: none;
-  }
   .mobileControls {
     display: flex;
-    .icon {
-      display: block;
-    }
   }
 }

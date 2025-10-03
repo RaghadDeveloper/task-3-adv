@@ -1,0 +1,25 @@
+.sliderButton,
+.mobile {
+  border-radius: 8px;
+  border-width: 2px;
+  padding: 14px;
+  background-color: white;
+  border: 2px solid var(--grey\20);
+  height: fit-content;
+}
+
+@media (max-width: 1600px) {
+  .sliderButton,
+  .mobile {
+    padding: 12px;
+  }
+}
+@media (max-width: 992px) {
+  .sliderButton {
+    padding: 12px;
+    display: none;
+  }
+  .mobile {
+    padding: 12px;
+  }
+}
