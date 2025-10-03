@@ -46,3 +46,10 @@ export const teamMembersHeader = {
   description:
     "At Little Learners Academy, our teaching team is the heart of our educational journey. We take great pride in employing highly qualified and passionate educators who possess a deep understanding of early childhood development. Our teachers create a warm and engaging atmosphere, encouraging curiosity, instilling confidence, and fostering a love for learning.",
 };
+
+export const featuresHeader = {
+  subTitle: "Our Features",
+  title: "Our Special Features",
+  description:
+    "Our kinder garden school provides a nurturing and stimulating environment, fostering a love for learning that lasts a lifetime. Join us as we embark on an exciting educational journey together!",
+};
