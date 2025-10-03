@@ -1,0 +1,29 @@
+.subjects {
+  margin: 0 162px 200px;
+}
+
+.cardsGroup {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(490px, 1fr));
+  justify-content: space-between;
+  gap: 50px;
+}
+
+@media (max-width: 1600px) {
+  .subjects {
+    margin: 0 80px 150px;
+  }
+  .cardsGroup {
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 40px;
+  }
+}
+
+@media (max-width: 992px) {
+  .subjects {
+    margin: 0 16px 80px;
+  }
+  .cardsGroup {
+    grid-template-columns: repeat(auto-fill, minmax(358px, 1fr));
+  }
+}
