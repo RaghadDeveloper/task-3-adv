@@ -1,0 +1,22 @@
+.filterItem {
+  border-radius: 6px;
+  padding: 14px 20px;
+  background-color: #ffffff;
+  border: 2px solid var(--grey\20);
+  min-width: fit-content;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 130%;
+  color: var(--grey\10);
+}
+.filterItem.active {
+  background-color: var(--orange\95);
+}
+
+@media (max-width: 1450px) {
+  .filterItem {
+    padding: 10px 16px;
+    font-size: 16px;
+  }
+}

@@ -1,3 +1,12 @@
+export const galleryFilters = [
+  "All",
+  "Classrooms",
+  "Library",
+  "Science Lab",
+  "Computer Lab",
+  "Garden and Nature Area",
+];
+
 export const roomsGallery = [
   {
     images: [

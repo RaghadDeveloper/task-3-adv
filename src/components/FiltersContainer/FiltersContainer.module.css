@@ -1,0 +1,29 @@
+.filtersContainer {
+  margin-bottom: 150px;
+  overflow-x: auto;
+
+  > div {
+    display: flex;
+    margin: 0 auto;
+    width: max-content;
+    gap: 15px;
+  }
+}
+.filtersContainer::-webkit-scrollbar {
+  height: 0px;
+}
+
+@media (max-width: 1600px) {
+  .filtersContainer {
+    margin-bottom: 120px;
+
+    > div {
+      gap: 10px;
+    }
+  }
+}
+@media (max-width: 992px) {
+  .filtersContainer {
+    margin-bottom: 80px;
+  }
+}
