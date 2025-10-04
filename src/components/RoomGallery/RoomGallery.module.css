@@ -1,0 +1,133 @@
+.roomGallery {
+  border-radius: 12px;
+  padding: 200px 50px 50px;
+  background: #ffffff;
+  border: 2px solid var(--grey\15);
+  box-shadow: 6px 6px 0px 2px var(--grey\10);
+  position: relative;
+  margin-top: 145px;
+
+  p {
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 150%;
+    color: var(--grey\30);
+  }
+}
+
+.imagesContainer {
+  position: absolute;
+  display: flex;
+  justify-content: space-evenly;
+  top: -145px;
+  left: 0;
+  width: 100%;
+
+  img {
+    height: 304px;
+    width: 21.6%;
+    border-radius: 12px;
+    border: 2px solid var(--grey\15);
+    object-fit: cover;
+    transition: all 0.3s ease-in-out;
+
+    &:hover {
+      transform: scale(1.1);
+    }
+  }
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+
+  h4 {
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 130%;
+    color: var(--grey\10);
+  }
+  div {
+    display: flex;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 1750px) {
+  .roomGallery {
+    padding: 180px 40px 40px;
+    box-shadow: 4px 4px 0px 1px var(--grey\10);
+    margin-top: 92px;
+
+    p {
+      font-size: 20px;
+    }
+  }
+
+  .imagesContainer {
+    top: -92px;
+
+    img {
+      height: 234px;
+      border-radius: 10px;
+    }
+  }
+
+  .head {
+    margin-bottom: 30px;
+
+    h4 {
+      font-size: 34px;
+    }
+    div {
+      gap: 16px;
+    }
+  }
+}
+
+@media (max-width: 1300px) {
+  .imagesContainer img {
+    width: 30%;
+  }
+}
+
+@media (max-width: 992px) {
+  .roomGallery {
+    padding: 120px 30px 30px;
+    box-shadow: 4px 4px 0px 1px var(--grey\10);
+    margin-top: 117px;
+
+    p {
+      font-size: 18px;
+      text-align: center;
+    }
+  }
+
+  .imagesContainer {
+    top: -117px;
+
+    img {
+      height: 203px;
+      width: 45%;
+    }
+  }
+
+  .head {
+    margin-bottom: 20px;
+    flex-direction: column-reverse;
+    gap: 20px;
+
+    h4 {
+      font-size: 28px;
+    }
+  }
+}
+
+@media (max-width: 700px) {
+  .imagesContainer img {
+    width: 85%;
+  }
+}

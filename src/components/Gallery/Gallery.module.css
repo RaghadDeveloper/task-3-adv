@@ -1,0 +1,27 @@
+.gallery {
+  margin: 0 162px 200px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 150px;
+}
+
+@media (max-width: 1600px) {
+  .gallery {
+    margin: 0 80px 150px;
+  }
+  .container {
+    gap: 120px;
+  }
+}
+
+@media (max-width: 992px) {
+  .gallery {
+    margin: 0 16px 80px;
+  }
+  .container {
+    gap: 80px;
+  }
+}

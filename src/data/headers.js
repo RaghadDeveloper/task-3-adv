@@ -60,3 +60,10 @@ export const subjectsHeader = {
   description:
     "At Little Learners Academy, we strive to cultivate a love for learning and equip children with essential skills for their future success. Our academic programs cover a wide range of subjects, allowing students to develop a strong foundation and discover their interests. Some key areas of learning include",
 };
+
+export const galleryHeader = {
+  subTitle: "Our Gallery",
+  title: "Our Rooms Gallery",
+  description:
+    "Step into our Gallery and immerse yourself in a visual journey of cherished moments and unforgettable experiences at our kindergarten school.",
+};
