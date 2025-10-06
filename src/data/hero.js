@@ -17,3 +17,10 @@ export const academicsHero = {
   description:
     "Welcome to our Academics page, where we take pride in providing a comprehensive and stimulating educational experience for your child. Our kindergarten school's academic program is thoughtfully designed to foster a love for learning while building a strong foundation of essential skills and knowledge. From language arts and mathematics to science and social studies, our curriculum is carefully crafted to spark curiosity and encourage active exploration.",
 };
+
+export const admissionHero = {
+  subTitle: "Admission",
+  title: "Join Our Family of Young Learners",
+  description:
+    "At Little Learners Academy, we welcome you to embark on an exciting educational journey for your child. Our admission process is designed to be transparent, straightforward, and inclusive. Here's a step-by-step guide to joining our school",
+};

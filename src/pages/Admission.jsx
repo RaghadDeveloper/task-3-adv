@@ -1,5 +1,12 @@
+import CommonHero from "../components/CommonHero/CommonHero";
+import { admissionHero } from "../data/hero";
+
 const Admission = () => {
-  return <div>Admission</div>;
+  return (
+    <>
+      <CommonHero data={admissionHero} />
+    </>
+  );
 };
 
 export default Admission;
