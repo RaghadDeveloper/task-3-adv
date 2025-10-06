@@ -1,0 +1,105 @@
+.yearCard {
+  border-radius: 12px;
+  padding: 30px 50px;
+  background-color: #ffffff;
+  border: 2px solid var(--grey\15);
+  box-shadow: 6px 6px 0px 2px var(--grey\10);
+  display: flex;
+  gap: 20px;
+  width: fit-content;
+  height: fit-content;
+
+  h6 {
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    font-size: 68px;
+    line-height: 130%;
+    color: var(--grey\10);
+  }
+}
+
+.year {
+  display: flex;
+  position: relative;
+  height: fit-content;
+}
+
+.horizontal {
+  position: absolute;
+  top: 50%;
+  left: -65px;
+  transform: translateY(-50%);
+  width: 55px;
+
+  .horizontalOrange {
+    position: relative;
+    height: 12px;
+    width: 100%;
+    background-color: var(--orange\80);
+  }
+
+  .horizontalBlack {
+    position: absolute;
+    background-color: #000;
+    width: 100%;
+    height: 2px;
+    bottom: 50%;
+  }
+
+  .circle {
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--grey\15);
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+  }
+
+  .circle:first-child {
+    left: -17px;
+  }
+  .circle:last-child {
+    right: -20px;
+  }
+}
+
+@media (max-width: 1600px) {
+  .yearCard {
+    border-radius: 10px;
+    padding: 24px 34px;
+    box-shadow: 4px 4px 0px 1px var(--grey\10);
+
+    img {
+      width: 60px;
+    }
+
+    h6 {
+      font-size: 48px;
+    }
+  }
+  .horizontal {
+    width: 44px;
+    left: -55px;
+  }
+}
+
+@media (max-width: 992px) {
+  .yearCard {
+    padding: 20px 24px;
+
+    img {
+      width: 50px;
+    }
+
+    h6 {
+      font-size: 38px;
+    }
+  }
+  .horizontal {
+    width: 22px;
+    left: -32px;
+  }
+}

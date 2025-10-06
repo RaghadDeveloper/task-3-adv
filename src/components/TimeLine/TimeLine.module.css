@@ -1,0 +1,83 @@
+.verticalOrange {
+  width: 22px;
+  background-color: var(--orange\80);
+  position: relative;
+  margin-right: 70px;
+  margin: 66px 70px 66px 0;
+}
+
+.verticalBlack {
+  width: 2px;
+  height: 100%;
+  background-color: #000;
+  position: absolute;
+  top: 0;
+  left: 50%;
+}
+
+@media (max-width: 1728px) {
+  .verticalOrange {
+    margin-bottom: 90px;
+  }
+}
+@media (max-width: 1600px) {
+  .verticalOrange {
+    margin-bottom: 66px;
+    margin-right: 56px;
+  }
+}
+@media (max-width: 1226px) {
+  .verticalOrange {
+    margin-bottom: 80px;
+  }
+}
+@media (max-width: 1106px) {
+  .verticalOrange {
+    margin-bottom: 106px;
+  }
+}
+@media (max-width: 1046px) {
+  .verticalOrange {
+    margin-bottom: 130px;
+  }
+}
+@media (max-width: 1006px) {
+  .verticalOrange {
+    margin-bottom: 152px;
+  }
+}
+@media (max-width: 992px) {
+  .verticalOrange {
+    margin: 50px 36px 165px 0;
+  }
+}
+@media (max-width: 868px) {
+  .verticalOrange {
+    margin-bottom: 190px;
+  }
+}
+@media (max-width: 622px) {
+  .verticalOrange {
+    margin-bottom: 212px;
+  }
+}
+@media (max-width: 504px) {
+  .verticalOrange {
+    margin-bottom: 240px;
+  }
+}
+@media (max-width: 442px) {
+  .verticalOrange {
+    margin-bottom: 260px;
+  }
+}
+@media (max-width: 402px) {
+  .verticalOrange {
+    margin-bottom: 284px;
+  }
+}
+@media (max-width: 366px) {
+  .verticalOrange {
+    margin-bottom: 310px;
+  }
+}

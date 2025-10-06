@@ -1,0 +1,50 @@
+.yearHistory {
+  display: flex;
+  position: relative;
+  display: flex;
+  gap: 50px;
+}
+
+.body {
+  h5 {
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 130%;
+    margin-bottom: 20px;
+    color: var(--grey\10);
+  }
+  p {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    color: var(--grey\20);
+  }
+}
+
+@media (max-width: 1600px) {
+  .yearHistory {
+    gap: 40px;
+  }
+
+  .body {
+    h5 {
+      font-size: 24px;
+    }
+    p {
+      font-size: 16px;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .yearHistory {
+    flex-direction: column;
+    gap: 30px;
+    align-items: start;
+  }
+
+  .body h5 {
+    font-size: 22px;
+  }
+}

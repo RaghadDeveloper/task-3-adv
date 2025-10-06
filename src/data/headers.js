@@ -40,6 +40,13 @@ export const achievementsHeader = {
     "Little Learners Academy takes pride in our commitment to delivering high-quality education and outstanding student experiences. We are honored to have received various awards and recognitions for our dedication to early childhood education. These accolades reflect our team's relentless efforts in creating an exceptional learning environment for our students.",
 };
 
+export const historyHeader = {
+  subTitle: "Our Progressive Journey",
+  title: "Our History",
+  description:
+    "Founded with a passion for early education in 2005, our kindergarten school boasts a rich history of empowering young learners to reach their potential through innovative teaching methods and a supportive learning environment",
+};
+
 export const teamMembersHeader = {
   subTitle: "Our Teachers With Experties",
   title: "Our Team Members",
