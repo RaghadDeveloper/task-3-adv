@@ -1,5 +1,12 @@
+import CommonHero from "../components/CommonHero/CommonHero";
+import { StudentLifeHero } from "../data/hero";
+
 const StudentLife = () => {
-  return <div>StudentLife</div>;
+  return (
+    <>
+      <CommonHero data={StudentLifeHero} />
+    </>
+  );
 };
 
 export default StudentLife;

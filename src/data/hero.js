@@ -24,3 +24,10 @@ export const admissionHero = {
   description:
     "At Little Learners Academy, we welcome you to embark on an exciting educational journey for your child. Our admission process is designed to be transparent, straightforward, and inclusive. Here's a step-by-step guide to joining our school",
 };
+
+export const StudentLifeHero = {
+  subTitle: "Enriching Student Life",
+  title: "Embracing Learning with Discovery and Joy",
+  description:
+    "Welcome to our Student Life page, where the magic of childhood comes alive through the enriching experiences and adventures that our students embark on each day. At our kindergarten school, we believe that learning goes beyond textbooks, and we strive to create a holistic and engaging environment that nurtures every aspect of a child's development.",
+};
