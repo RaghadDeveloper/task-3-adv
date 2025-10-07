@@ -1,16 +1,20 @@
 import { useEffect, useState } from "react";
-import Benefits from "./components/Benefits/Benefits";
-import ExploreMore from "./components/ExploreMore/ExploreMore";
-import Faq from "./components/Faq/Faq";
 import Footer from "./components/Footer/Footer";
 import Header from "./components/Header/Header";
-import Hero from "./components/Hero/Hero";
-import Testimonials from "./components/Testimonials/Testimonials";
 import Loader from "./components/Loader/Loader";
-import { Outlet } from "react-router-dom";
+import { Outlet, useLocation } from "react-router-dom";
+import ScrollToTop from "./components/ScrollToTop/ScrollToTop";
 
 function App() {
   const [loading, setLoading] = useState(false);
+  const location = useLocation();
+
+  useEffect(() => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
+  }, [location]);
 
   useEffect(() => {
     setLoading(true);
@@ -32,6 +36,7 @@ function App() {
       <Header />
       <Outlet />
       <Footer />
+      <ScrollToTop />
     </div>
   );
 }
