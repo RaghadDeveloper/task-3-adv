@@ -1,8 +1,10 @@
 import { HiArrowRight } from "react-icons/hi";
 import styles from "./PageCard.module.css";
+import { useNavigate } from "react-router-dom";
 
 const PageCard = ({ card }) => {
-  const { title, description } = card;
+  const { title, description, path } = card;
+  const navigate = useNavigate();
 
   return (
     <div className={styles.pageCard}>
@@ -17,7 +19,7 @@ const PageCard = ({ card }) => {
         <span className={styles.circle} />
       </div>
       <p>{description}</p>
-      <button>
+      <button onClick={() => navigate(path)}>
         Learn More <HiArrowRight />
       </button>
     </div>
