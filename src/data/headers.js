@@ -81,3 +81,10 @@ export const activitiesHeader = {
   description:
     "At Little Learners Academy, we believe in nurturing well-rounded individuals. Our extracurricular activities offer a diverse range of experiences that complement our academic curriculum and encourage students to explore their interests and passions. We offer a wide array of extracurricular activities, including",
 };
+
+export const supportHeader = {
+  subTitle: "Our Achievements",
+  title: "Student Support",
+  description:
+    "At Little Learners Academy, we are committed to providing a supportive and nurturing environment that meets the unique needs of each student. Our student support services include",
+};
