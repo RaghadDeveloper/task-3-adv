@@ -74,3 +74,10 @@ export const galleryHeader = {
   description:
     "Step into our Gallery and immerse yourself in a visual journey of cherished moments and unforgettable experiences at our kindergarten school.",
 };
+
+export const activitiesHeader = {
+  subTitle: "Our Features",
+  title: "Extracurricular Activities",
+  description:
+    "At Little Learners Academy, we believe in nurturing well-rounded individuals. Our extracurricular activities offer a diverse range of experiences that complement our academic curriculum and encourage students to explore their interests and passions. We offer a wide array of extracurricular activities, including",
+};
