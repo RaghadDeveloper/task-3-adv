@@ -75,6 +75,13 @@ export const galleryHeader = {
     "Step into our Gallery and immerse yourself in a visual journey of cherished moments and unforgettable experiences at our kindergarten school.",
 };
 
+export const processHeader = {
+  subTitle: "Process",
+  title: "Admission Process",
+  description:
+    "Embark on a remarkable educational journey with us! Our Admission and Enrollment process is the gateway to providing your child with an exceptional learning experience at our kindergarten school",
+};
+
 export const activitiesHeader = {
   subTitle: "Our Features",
   title: "Extracurricular Activities",

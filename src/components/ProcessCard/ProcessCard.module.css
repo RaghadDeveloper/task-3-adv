@@ -1,0 +1,132 @@
+.processCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.num {
+  border-radius: 12px;
+  padding: 14px 30px;
+  background-color: #ffffff;
+  border: 2px solid var(--grey\15);
+  box-shadow: 6px 6px 0px 2px var(--grey\10);
+  width: fit-content;
+  margin-bottom: 77px;
+  position: relative;
+
+  span {
+    font-family: "Raleway", sans-serif;
+    font-weight: 800;
+    font-size: 60px;
+    line-height: 130%;
+    color: var(--grey\10);
+  }
+}
+
+.line {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  .orangeLine {
+    position: relative;
+    width: 12px;
+    height: 79px;
+    background: var(--orange\80);
+  }
+  .circle {
+    position: absolute;
+    top: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--grey\15);
+    background-color: white;
+    border-radius: 50%;
+    z-index: 1;
+  }
+  .blackLine {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 2px;
+    height: 100%;
+    background: #000;
+  }
+}
+
+.content {
+  flex-grow: 1;
+  border-radius: 12px;
+  padding: 50px;
+  background-color: #ffffff;
+  border: 2px solid var(--grey\15);
+  box-shadow: 6px 6px 0px 2px var(--grey\10);
+
+  h3 {
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 130%;
+    color: var(--grey\10);
+    margin-bottom: 20px;
+  }
+  p {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    color: var(--grey\30);
+  }
+}
+
+@media (max-width: 1600px) {
+  .num {
+    border-radius: 10px;
+    padding: 10px 24px;
+    box-shadow: 4px 4px 0px 1px var(--grey\10);
+    margin-bottom: 51px;
+
+    span {
+      font-size: 44px;
+    }
+  }
+
+  .line {
+    .orangeLine {
+      width: 12px;
+      height: 53px;
+    }
+    .circle {
+      top: -8px;
+    }
+  }
+  .content {
+    border-radius: 10px;
+    padding: 40px;
+    box-shadow: 4px 4px 0px 1px var(--grey\10);
+
+    h3 {
+      font-size: 30px;
+      margin-bottom: 16px;
+    }
+    p {
+      font-size: 16px;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .content {
+    padding: 30px;
+
+    h3 {
+      font-size: 26px;
+      margin-bottom: 14px;
+    }
+    p {
+      font-size: 16px;
+    }
+  }
+}

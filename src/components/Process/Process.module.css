@@ -1,0 +1,30 @@
+.process {
+  margin: 0 162px 200px;
+}
+
+.cardsGroup {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(399px, 1fr));
+  justify-content: space-between;
+  column-gap: 50px;
+  row-gap: 100px;
+}
+
+@media (max-width: 1600px) {
+  .process {
+    margin: 0 80px 150px;
+  }
+  .cardsGroup {
+    column-gap: 40px;
+    row-gap: 80px;
+  }
+}
+
+@media (max-width: 992px) {
+  .process {
+    margin: 0 16px 80px;
+  }
+  .cardsGroup {
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  }
+}
