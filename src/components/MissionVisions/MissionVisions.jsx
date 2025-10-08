@@ -1,7 +1,7 @@
 import styles from "./MissionVisions.module.css";
 import { missionVisionsHeader } from "../../data/headers";
 import SectionHeader from "../SectionHeader/SectionHeader";
-import MissionVisionCard from "../missionVisionCard/missionVisionCard";
+import MissionVisionCard from "../MissionVisionCard/MissionVisionCard";
 import { missionVisionsCards } from "../../data/missionVisionCards";
 
 const MissionVisions = () => {
