@@ -15,7 +15,7 @@
   left: 50%;
 }
 
-@media (max-width: 1728px) {
+@media (max-width: 1734px) {
   .verticalOrange {
     margin-bottom: 90px;
   }
@@ -28,12 +28,17 @@
 }
 @media (max-width: 1226px) {
   .verticalOrange {
+    margin-bottom: 75px;
+  }
+}
+@media (max-width: 1218px) {
+  .verticalOrange {
     margin-bottom: 80px;
   }
 }
 @media (max-width: 1106px) {
   .verticalOrange {
-    margin-bottom: 106px;
+    margin-bottom: 101px;
   }
 }
 @media (max-width: 1046px) {
@@ -58,12 +63,17 @@
 }
 @media (max-width: 622px) {
   .verticalOrange {
-    margin-bottom: 212px;
+    margin-bottom: 200px;
+  }
+}
+@media (max-width: 592px) {
+  .verticalOrange {
+    margin-bottom: 220px;
   }
 }
 @media (max-width: 504px) {
   .verticalOrange {
-    margin-bottom: 240px;
+    margin-bottom: 230px;
   }
 }
 @media (max-width: 442px) {
