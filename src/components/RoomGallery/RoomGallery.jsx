@@ -80,8 +80,18 @@ const RoomGallery = ({ room }) => {
         <h4>{title}</h4>
 
         <div>
-          <SliderButton direction="prev" onClick={handlePrev} mobile />
-          <SliderButton direction="next" onClick={handleNext} mobile />
+          <SliderButton
+            direction="prev"
+            onClick={handlePrev}
+            mobile
+            disabled={currentIndex === 0}
+          />
+          <SliderButton
+            direction="next"
+            onClick={handleNext}
+            mobile
+            disabled={currentIndex === totalImages - imagesToShow}
+          />
         </div>
       </div>
       <p>{description}</p>

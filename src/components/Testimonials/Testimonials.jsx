@@ -68,7 +68,11 @@ const Testimonials = () => {
     <section className={styles.testimonials}>
       <SectionHeader headerInfo={testimonialsHeader} />
       <div className={styles.carousel}>
-        <SliderButton direction="prev" onClick={handlePrev} />
+        <SliderButton
+          direction="prev"
+          onClick={handlePrev}
+          disabled={currentIndex === 0}
+        />
 
         <div className={styles.testimonialCards}>
           {testimonialsCards
@@ -78,11 +82,25 @@ const Testimonials = () => {
             ))}
         </div>
 
-        <SliderButton direction="next" onClick={handleNext} />
+        <SliderButton
+          direction="next"
+          onClick={handleNext}
+          disabled={currentIndex === totalCards - cardsToShow}
+        />
       </div>
       <div className={styles.mobileControls}>
-        <SliderButton direction="prev" onClick={handlePrev} mobile />
-        <SliderButton direction="next" onClick={handleNext} mobile />
+        <SliderButton
+          direction="prev"
+          onClick={handlePrev}
+          mobile
+          disabled={currentIndex === 0}
+        />
+        <SliderButton
+          direction="next"
+          onClick={handleNext}
+          mobile
+          disabled={currentIndex === totalCards - cardsToShow}
+        />
       </div>
     </section>
   );

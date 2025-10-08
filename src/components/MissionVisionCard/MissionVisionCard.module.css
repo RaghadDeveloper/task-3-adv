@@ -5,12 +5,17 @@
   border: 2px solid var(--grey\15);
   box-shadow: 6px 6px 0px 2px var(--grey\10);
   flex: 1;
+  transition: all 0.3s ease-in-out;
 
   > div {
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin-bottom: 60px;
+  }
+
+  &:hover {
+    transform: scale(1.05);
   }
 }
 

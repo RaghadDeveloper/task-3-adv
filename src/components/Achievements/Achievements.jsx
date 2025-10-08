@@ -65,8 +65,18 @@ const Achievements = () => {
       <div className={styles.footer}>
         <p>{totalCards - currentIndex - cardsToShow} More Awards</p>
         <div>
-          <SliderButton direction="prev" onClick={handlePrev} mobile />
-          <SliderButton direction="next" onClick={handleNext} mobile />
+          <SliderButton
+            direction="prev"
+            onClick={handlePrev}
+            mobile
+            disabled={currentIndex === 0}
+          />
+          <SliderButton
+            direction="next"
+            onClick={handleNext}
+            mobile
+            disabled={currentIndex === totalCards - cardsToShow}
+          />
         </div>
       </div>
     </section>
